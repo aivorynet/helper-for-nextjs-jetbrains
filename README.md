@@ -1,0 +1,107 @@
+[![Version](https://img.shields.io/jetbrains/plugin/v/net.aivory.helper.nextjs)](https://plugins.jetbrains.com/plugin/index?xmlId=net.aivory.helper.nextjs) [![Downloads](https://img.shields.io/jetbrains/plugin/d/net.aivory.helper.nextjs)](https://plugins.jetbrains.com/plugin/index?xmlId=net.aivory.helper.nextjs) [![Rating](https://img.shields.io/jetbrains/plugin/r/stars/net.aivory.helper.nextjs)](https://plugins.jetbrains.com/plugin/index?xmlId=net.aivory.helper.nextjs)
+
+# Helper for Next.js
+
+Work on your Next.js site in the IDE: App Router and Pages Router content, MDX front matter, images, and deploy setup. One-time purchase, no subscription. Also npm package install, quality checks, and live preview. No AI.
+
+![Helper for Next.js](docs/images/01-overview.png)
+
+Helper for Next.js has no AI and no subscription. It works offline. The addon list falls back to a built-in list, and addon install needs Node.js and npm.
+
+This repository takes issues only. It holds no source code. The plugin is a paid plugin from [AIVory](https://aivory.net).
+
+## Install
+
+1. Open **Settings > Plugins > Marketplace** in your IDE.
+2. Search for **Helper for Next.js**.
+3. Click **Install**, then restart the IDE.
+
+You can also install it from the [Marketplace page](https://plugins.jetbrains.com/plugin/index?xmlId=net.aivory.helper.nextjs).
+
+Open a project that has a Next.js site, then open the tool windows **Next.js Navigator** (left), **Next.js Workspace** (bottom), and **Next.js Content** (right). A welcome balloon shows at the first start. Reopen it from **Help > Helper for Next.js: Welcome**. The tour is in **Help > Helper for Next.js: Tour**.
+
+## What it does
+
+The Helper adds three tool windows and a Preview tab in the editor.
+
+| Window | Tab | What you do there |
+|---|---|---|
+| Next.js Navigator (left) | Content tree | Browse the App Router, the Pages Router, content files, and components |
+| Next.js Workspace (bottom) | Media | Search the media files, copy a path or a Markdown image link, delete files |
+| Next.js Workspace (bottom) | Addons | Search, one-click install, and uninstall npm packages: themes, plugins, integrations, and starters |
+| Next.js Workspace (bottom) | Quality | Run a quality audit with scores for SEO, accessibility, and performance |
+| Next.js Workspace (bottom) | Deploy | Add a deploy target and write its config file (Netlify, Vercel, Cloudflare Pages, Firebase Hosting, GitHub Actions, GitLab CI, Bitbucket Pipelines, CircleCI, SSH and rsync, AWS S3) |
+| Next.js Workspace (bottom) | Images | Set resize, quality, WebP, and responsive sizes. Open the image editor from Media (crop, rotate, flip, resize) |
+| Next.js Content (right) | Content | Create a post or a page |
+| Next.js Content (right) | Page Layout | Build a page layout |
+| Next.js Content (right) | Front Matter | Edit the front matter of the open file in a form (YAML, TOML, JSON) |
+| Editor | Preview | Open a content file in the Preview tab of the editor, with the Next.js dev server started for you |
+
+The plugin also adds a Next.js Dev run configuration, a file type for `next.config.js`, `next.config.mjs`, and `next.config.ts`, and these entries in the Tools menu: New Content, Refresh Content, Build Site, Start Dev Server, Stop Dev Server, and Addon Manager.
+
+## Screenshots
+
+**Front Matter form**
+
+![Front Matter form](docs/images/02-front-matter.png)
+
+**Page Layout**
+
+![Page Layout](docs/images/03-page-layout.png)
+
+**Addons**
+
+![Addons](docs/images/04-addons.png)
+
+**Deploy**
+
+![Deploy](docs/images/05-deploy.png)
+
+**Images**
+
+![Images](docs/images/06-images.png)
+
+**Quality audit**
+
+![Quality audit](docs/images/07-quality.png)
+
+**Welcome at the first start**
+
+![Welcome at the first start](docs/images/08-welcome.png)
+
+**Live preview**
+
+![Live preview](docs/images/09-preview.png)
+
+## Price
+
+- \$14.90 for an individual license, \$19.90 for an organization license
+- One-time purchase, no subscription
+- 50% off for universities and educational organizations, startups, and non-profits
+- 40% off for former student license holders
+
+## Feedback
+
+We are a young plugin. Bug reports and ideas are welcome.
+
+- Open an [issue](https://github.com/aivorynet/helper-for-nextjs-jetbrains/issues) in this repository.
+- Leave a [review](https://plugins.jetbrains.com/plugin/index?xmlId=net.aivory.helper.nextjs) on the Marketplace.
+- Write to support@aivory.net.
+
+## Documentation
+
+- [Tutorials](https://plugins.jetbrains.com/plugin/index?xmlId=net.aivory.helper.nextjs): open the Tutorials tab on the Marketplace page
+
+## Videos
+
+Videos are not published yet.
+
+## Kronk CMS Manager
+
+Need every static site generator and AI features? See [Kronk CMS Manager](https://plugins.jetbrains.com/plugin/29886-kronk-cms-manager).
+
+## License
+
+The plugin is proprietary. The license terms are shown at purchase on the JetBrains Marketplace.
+
+Helper for Next.js is an independent plugin and is not affiliated with Vercel or JetBrains.
